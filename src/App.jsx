@@ -3,9 +3,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Homepage from "./pages/Homepage";
 import Process from "./pages/Process";
 import Featured from "./pages/featured";
-import Catalogue from "./pages/Catalogue";
-import Services from "./pages/Services";
-import Navbar from "./components/Navbar";
+import Catalogue from "./pages/catalogue";
+import Services from "./pages/services";
+import Navbar from "./components/navbar";
 import Footer from "./components/footer";
 import About from "./pages/about";
 
